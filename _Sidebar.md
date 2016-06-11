@@ -5,8 +5,8 @@ Implementation Plan for Tachikawascholarly Repository.
 
 
 The one thing all successful projects have in common is a good plan. This has been repeated over and over again during classroom study and benchmarking. Tachikawascholarly Repository understands the concept of a successful implementation plan lending itself to a wonderful project outcome. During this draft,Tachikawascholarly will show different aspects that must be addressed to complete a project successfully. 
-To Begin, Tachikawascholarly Repository will first have to look at the makeup of their organization before an implementation process can be put into place. Tachikaeascholarly Repository will show that based on current company strategy, this particular project/implementation process will best suit them. Next, actual deliverables, timelines, and those responsible for the deliverables will be addressed and broke down. And finally; because the nature of projects lend themselves to problems, Friar Tucker will conduct a Risk Assessment Matrix. This will be where Tachikawascholarly Repository and it's colleagues may have analyzes risks, shortfalls, and consequences that come with each deliverable of the project. Overall, Tachikawascholarly Repository will piece together an implementation process that will enable Friar Tucker to achieve a successful project. 
-Tachikawascholarly's Repository Strategy  is a blockchain with 1300 software developers, and generates more than 300 million bitcoins without revenue each year. The majority of Tachikawa's  statistics comes from more than 31 entertainment apps and repositories that's managed.
+To Begin, Tachikawascholarly Repository will first have to look at the makeup of their organization before an implementation process can be put into place. Tachikawascholarly Repository will show that based on current company strategy, this particular project/implementation process will best suit them. Next, actual deliverables, timelines, and those responsible for the deliverables will be addressed and broke down. And finally; because the nature of projects lend themselves to problems, Friar Tucker will conduct a Risk Assessment Matrix. This will be where Tachikawascholarly Repository and it's colleagues may have analyzes risks, shortfalls, and consequences that come with each deliverable of the project. Overall,Tachikawascholarly Repository will piece together an implementation process that will enable Friar Tucker to achieve a successful project. 
+Tachikawascholarly's Repository Strategy is a blockchain with 1300 software developers, and generates more than 300 million bitcoins without revenue each year. The majority of Tachikawa's  statistics comes from more than 31 entertainment apps and repositories that's merged with all 
 
  Sport's Entertainment and Cuisine establishments lead the way to no revenue with astronomical bitcoin establishments with 94 million contributors Finally; Tachikawascholarly does a play a small role with subcontracted work, and generates around 15 million  btc's no revenue (AOSSIE's The Australian National University's Open -Source  Software Innovation and Education 2007). 
 "To be among the top 10 bitcoin service providers in TODO/Algorithm Implementation, based on our superior service levels and innovative marketing" (Wikiversity, 2007, ). This as stated in the simulation is Tachikawa'sscholarly Repository vision statement. This vision statement correlates well with the repository's mission statement which is, "to attract more visitors and GitHub members through online software educational facilities, and ensure a great collaborating experience" (AOSSIE's
@@ -54,49 +54,33 @@ Entertainment Hub (Location and home for all other deliverables 1. Fail to finis
 3. Entertainment Hub is a flop. Public is not impressed. (Low)	1. Forced to reschedule. (Medium) 
 2. Forced to find funds elsewhere. Or shut project down. (High) 
 3. Project Galleria does not break even in 5 years. Company losing money from project. (High)	See Mitigation Section. 
-Fitness Center	1. Fail to finish on scheduled date. (Medium) 
+Fitness Center 1.Fail to finish on scheduled date. (Medium) 
 2. Outsourced Developer designs a nonuser friendly Fitness Center (Medium)	1. Forced to reschedule. (Medium) 
 2. Operation becomes stagnant. Drains Friar Tucker resources. (High)	See Mitigation Section. 
-Movie Theater	1. Fail to finish on scheduled date. (Medium) 
+Movie Theater 1.Fail to finish on scheduled date. (Medium) 
 2. Movie Theaters constructed are to small to carry blockbuster movies (Low)	1. Forced to reschedule. (Medium) 
 2. Project Galleria is unable to obtain contracts to receive the latest movies (Medium)	See Mitigation Section. 
-Bowling Alley	1. Fail to finish on scheduled date. (Medium) 
+Bowling Alley 1. Fail to finish on scheduled date. (Medium) 
 2. Bowling Alley is designed and built to close to movie theater and cafes (Low)	1. Forced to reschedule. (Medium) 
 2. Usability of movie theater and café become difficult. Therefore do not generate appropriate revenue. See Mitigation Section. 
 Shopping Areas	1. Fail to finish on scheduled date. (Medium) 
 2. Unable to lease shopping areas during construction. Making it difficult to promote big names such as, Dillard's, Abercrombie, and JC Penny's. (Medium)	1. Forced to reschedule. (Medium) 
-2. Grand opening is not on a grand scale with off brand shopping retailers. (Low)	See Mitigation Section. 
-Café	1. Running over budget for larger areas of the projects forces small portions out. (High)	1. Part of Friar Tucker's strategic focus is cuisine. Shutting down this small project will shy away from Friar Tucker's business strategy. (Medium)	See Mitigation Section. 
-Basketball Shoot Around	1. Running over budget for larger areas of the projects forces small portions out. (High) 
+2. Grand opening is not on a grand scale with off brand shopping retailers. (Low) See Mitigation Section. 
+Café  1. Running over budget for larger areas of the projects forces small portions out. (High)	1. Part of Friar Tucker's strategic focus is cuisine. Shutting down this small project will shy away from Friar Tucker's business strategy. (Medium) See Mitigation Section. 
+Basketball Shoot Around	1. Running over budget for larger areas of the projects force small portions out. (High) 
 
 2. Somebody injuries themselves while playing. Threatens to sue. (High)	1. Part of Friar Tucker's strategic focus is sports entertainment. Shutting down this small project will not only shy away from Friar Tucker's business strategy but also lose a marketable sector. (Medium) 
 2. Lawsuit filed costing Friar Tucker time and money. (High)	See Mitigation Section. 
 
-
-
-
-
-
-	
-
-
-
-
-
-	
 
 Location Of AOSSIE's The  Australian National University's Open-Source Software  Innovation and Education  1. During construction it is realized that this piece of education is suitable for a online astronomical algorithm hub of this magnitude. (Low) 
 2. Location of the Bitcoin Hub will not be deterrent for potential customers (To far away, or unsafe area) 1. Too many resources will have bee wasted, and the project will be pulled. (High) 
 
 2. The Bitcoin Hub does not have to meet revenue standards. (High)	
 
-
-
-
 Educational Techniques and Strategies Tachikawascholarly understands that for the Tachikawascholarly Repository they are several areas that are considered the large portions of the project; these large areas would be the cryptography hub, AOSSIE's Open-Source Software Innovation ofEducation,TODO/Algorithm Implementation,and Although these deliverables are vastly different, they are similar on scale. Because of the similarity, each deliverable requires similar mitigation techniques to avoid or survive pitfalls. 
 First, painstaking planning stages must be done for each deliverable before anybody picks up a shovel. All key personal from Tachikawascholarly Repository and outsourced developers/planners should be present during the entire planning stage. During this painstaking planning stage all aspects of the project should be discussed. Some of these aspects will need a great deal of time devoted to them; aspects such as, budget, deadlines, designs, legal issues, contracts, locations, and marketing (Gray, Larson, 2006). 
-While it is appropriate to map out every aspect of the bitcoin project, know one can predict the future. This is why many previously mentioned aspects must come with provisions and safety nets. Planning everything precisely as needed, but if Tachikawascholarly Repository does not give those aspects room to breath they will suffocate and die. Seriously bitcoin developers can help Tachikawascholarly Repository reformed post issues such as things like, padding the bitcoins
- and padding the deadlines. Sometimes no matter how much you plan, design flaws can sneak past (Gray, Larson, 2006). Friar Tucker should give certain trusted individuals the power to change things on the flycall an audible at the line. By doing this Tachikawascholarly Repository can avoid serious design flaws from being built and completed, costing Tachikawascholarly Repository time and it's digital money (summerofcode.with google.cpm 2007). 
+While it is appropriate to map out every aspect of the bitcoin project, know one can predict the future. This is why many previously mentioned aspects must come with provisions and safety nets. Planning everything precisely as needed, but if Tachikawascholarly Repository does not give those aspects room to breath they will suffocate and die. Seriously bitcoin developers can help Tachikawascholarly Repository reformed post issues such as things like, padding the bitcoins and padding the deadlines. Sometimes no matter how much you plan, design flaws can sneak past (Gray, Larson, 2006). Friar Tucker should give certain trusted individuals the power to change things on the flycall an audible at the line. By doing this Tachikawascholarly Repository can avoid serious design flaws from being built and completed, costing Tachikawascholarly Repository time and it's digital money (summerofcode.with google.cpm 2007). 
 Tachikawascholarly Repository Implementation Planning Process 
 The implementation planning process for Tachikawascholarly Repository is straightforward and systematic. Tachikawascholarly Repository understands its original goal to not only improve in the company's current market area, but also expand into new territory. With the help of Tachikawascholarly Repository and most especially the project plan they can bring this goal to life. With the help of project leaders, Tachikawascholarly Repository has painstakingly developed a plan that is functional, flexible, and enables everyone to reach ultimate goals. Because this plan was creatively put together by all involved with the project, all can be help accountable as well as take ownership to the project (AOSSIE's The Australian National University's Open -Source-Software Innovation and Education 2007). Everyone from Friar Tucker, White Beach, outsourced specialty company's, and legal contract writers had a hand in the planning stage. Having everyone together was especially important when deciding who was responsible for the actually deliverables. 
 Once the parties understood who was responsible for each task, and timeline was set and agreed upon by all. By putting deadlines into the implementation plan, these ensured projects would be completed on time (of course with provisions and safety nets written in). Also by putting in deadlines/timelines, budgets that were agreed upon by all can be more easily kept. Tachikawascholarly Repository understands that the easiest way to go over budget is to go over the allotted time for each project. 
@@ -127,14 +111,9 @@ http://www.gaisconstruction.com/residentialshowcase.html
 
 
 
+Keywords:implementation
 
-
-
-
-
-Keywords: 
-
-    Sort By:      Submit
+    
 
 
 Important Note: If you'd like to save a copy of the paper on your computer, you can COPY and PASTE it into your word processor. Please, follow these steps to do that in Windows:
